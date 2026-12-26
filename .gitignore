@@ -1,0 +1,6 @@
+private/
+*.key
+*.pem
+.env
+*secret*
+*token*
