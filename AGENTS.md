@@ -29,5 +29,6 @@
 - 工作背景与证照口径 → `profile.md`
 - 流程梳理/材料清单/进度计划/手续变更/分期分批 → `work/workflows.md`
 - 工程建设项目外网申报系统报件填报（14种事项步骤/字段/材料/自动填写工作法） → `work/baojian-filing.md`
+- 一网通办联审平台审批（四阶段事项/多图联审/施工许可/开工一件事/竣工联合验收） → `work/lianshen-filing.md`
 - 新智能体启动提示词 → `prompts/bootstrap.md`
 - 机器可读索引 → `manifest.json`、`llms.txt`

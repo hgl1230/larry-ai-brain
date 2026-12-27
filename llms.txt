@@ -12,6 +12,7 @@
 ## Work
 - [work/workflows.md](work/workflows.md): 流程梳理、报批材料清单、进度计划、手续变更、分期分批实施
 - [work/baojian-filing.md](work/baojian-filing.md): 外网申报系统14种报件事项的步骤、填报字段、材料清单与自动填写工作法
+- [work/lianshen-filing.md](work/lianshen-filing.md): 一网通办联审平台四阶段事项、多图联审、施工许可、开工一件事、竣工联合验收流程与材料
 
 ## Prompts
 - [prompts/bootstrap.md](prompts/bootstrap.md): 新智能体启动提示词
